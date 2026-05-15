@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Guess The Number</title>
+
+    <!-- Bootstrap -->
+    <link
+        rel="stylesheet"
+        href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
+    />
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <div class="container-fluid bg-container">
+
+        <!-- Top Section -->
+        <div class="row bg-white">
+            <div class="col-12 col-md-6 m-auto text-center pt-5 pb-5">
+
+                <img
+                    class="guess-game-img"
+                    src="https://d2clawv67efefq.cloudfront.net/ccbp-dynamic-webapps/guess-game-img.png"
+                    alt="Guess Game"
+                />
+
+                <p class="game-description">
+                    Find out the right number between 1 to 100
+                </p>
+
+            </div>
+        </div>
+
+        <!-- Game Section -->
+        <div class="row">
+            <div class="col-12 guess-bg-container text-center">
+
+                <h1 class="guess-heading">
+                    Guess The Number
+                    <img
+                        class="guess-number-image"
+                        src="https://d2clawv67efefq.cloudfront.net/ccbp-dynamic-webapps/guess-number-img.png"
+                        alt="Number"
+                    />
+                </h1>
+
+                <input
+                    type="text"
+                    id="userInput"
+                    class="user-input"
+                    placeholder="Enter Number"
+                />
+
+                <div>
+                    <button class="btn btn-info check-guess" onclick="checkGuess()">
+                        Check
+                    </button>
+                </div>
+
+                <p id="gameResult" class="game-result"></p>
+
+            </div>
+        </div>
+
+    </div>
+
+    <!-- JS File -->
+    <script src="script.js"></script>
+
+</body>
+</html>

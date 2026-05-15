@@ -1,0 +1,78 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.bg-container {
+    background-color: #246db6;
+    min-height: 100vh;
+}
+
+.guess-game-img {
+    width: 100%;
+    max-width: 400px;
+}
+
+.game-description {
+    color: #323f4b;
+    font-family: "Roboto", sans-serif;
+    font-size: 24px;
+    font-weight: 500;
+    margin-top: 20px;
+}
+
+.guess-bg-container {
+    background-color: #246db6;
+    padding: 30px;
+}
+
+.guess-heading {
+    color: white;
+    font-family: "Roboto", sans-serif;
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.guess-number-image {
+    width: 50px;
+}
+
+.user-input {
+    width: 300px;
+    padding: 12px;
+    text-align: center;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 28px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 500;
+
+    outline: none;
+}
+
+.game-result {
+    color: white;
+    font-size: 24px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 500;
+
+    padding: 12px;
+    margin-top: 20px;
+
+    border-radius: 8px;
+}
+
+.check-guess {
+    width: 170px;
+    margin-top: 20px;
+    padding: 10px;
+    border-radius: 6px;
+
+    font-size: 18px;
+}
